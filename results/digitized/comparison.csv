@@ -1,0 +1,7 @@
+"trial","arm","n","mean_abs_pp","max_abs_pp","worst_month"
+"checkmate","Nivolumab",751,0.701,2.5,2.7
+"checkmate","Docetaxel",691,0.673,2.66,2.6
+"flaura","Osimertinib",521,0.31,2.22,48
+"flaura","Comparator_EGFR_TKI",521,0.27,1.35,47
+"keynote","Pembrolizumab",756,0.651,1.92,0.4
+"keynote","Chemotherapy",744,0.302,1.33,6
